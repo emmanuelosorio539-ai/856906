@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "donutauction",
+  "version": "${version}",
+  "name": "Donut Auction Helper",
+  "description": "Panel de subastas para DonutSMP: item, timer, min/max bid y mas.",
+  "environment": "client",
+  "entrypoints": { "client": ["com.donutauction.DonutAuctionClient"] },
+  "depends": { "fabricloader": ">=0.19.5", "minecraft": "~26.3", "java": ">=25", "fabric-api": "*" }
+}
